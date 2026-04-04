@@ -36,5 +36,3 @@ Aplicação em Streamlit para comparar o consumo de medicamentos entre unidades 
 - ◉ Evoluir continuamente nas trilhas da DIO e em projetos próprios
 
 ---
-
-<p align="center">Sempre aprendendo.</p>
