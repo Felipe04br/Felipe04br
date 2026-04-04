@@ -37,4 +37,4 @@ Aplicação em Streamlit para comparar o consumo de medicamentos entre unidades 
 
 ---
 
-<p align="center">Feito com 💙 — sempre aprendendo.</p>
+<p align="center">Sempre aprendendo.</p>
