@@ -1,16 +1,40 @@
-## Hi there 👋
+# 👋 Olá, seja bem-vindo ao meu perfil!
 
-<!--
-**Felipe04br/Felipe04br** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Farmacêutico · Desenvolvedor em formação · Analista de dados**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Sou farmacêutico em transição para a tecnologia, com foco em atuar como **desenvolvedor** ou **analista de dados**. Combino expertise em planejamento e conhecimento do setor de saúde com habilidades em desenvolvimento para criar soluções que aprimoram processos e cuidados. Meu objetivo é aplicar tecnologia de forma a **impactar positivamente a sociedade**.
+
+---
+
+## 🛠️ Tecnologias
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-1D9E75?style=for-the-badge&logo=postgresql&logoColor=white)
+![Java](https://img.shields.io/badge/Java-E34A34?style=for-the-badge&logo=openjdk&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+
+---
+
+## 📌 Projetos em destaque
+
+### 📚 [DIO — Desafios e Projetos](./DIO)
+Exercícios e projetos desenvolvidos nos cursos da Digital Innovation One: lógica de programação, JavaScript e Python.
+
+### 📊 [Dashboard Comparativo de Medicamentos](./Dashboard-Medicamentos)
+Aplicação em Streamlit para comparar o consumo de medicamentos entre unidades de saúde, com filtros interativos e visualizações.
+
+---
+
+## 🎯 Objetivos
+
+- ⚕ Criar soluções tecnológicas para o setor de saúde, unindo farmácia e dados
+- ◈ Atuar como desenvolvedor ou analista de dados, com foco em impacto social positivo
+- ◉ Evoluir continuamente nas trilhas da DIO e em projetos próprios
+
+---
+
+<p align="center">Feito com 💙 — sempre aprendendo.</p>
