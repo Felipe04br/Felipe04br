@@ -25,7 +25,7 @@ Sou farmacêutico em transição para a tecnologia, com foco em atuar como **des
 Exercícios e projetos desenvolvidos nos cursos da Digital Innovation One: lógica de programação, JavaScript e Python.
 
 ### 📊 [Projetos da Faculdade](https://github.com/Felipe04br/ProjetosFaculdade)
-Dentre as quais de descata a aplicação em Streamlit para comparar o consumo de medicamentos entre unidades de saúde, com filtros interativos e visualizações.
+Dentre as quais se descata a aplicação em Streamlit para comparar o consumo de medicamentos entre unidades de saúde, com filtros interativos e visualizações.
 
 ---
 
