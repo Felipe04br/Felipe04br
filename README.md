@@ -10,29 +10,62 @@ Sou farmacêutico em transição para a tecnologia, com foco em atuar como **des
 
 ## 🛠️ Tecnologias
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+**Principais**
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-1D9E75?style=for-the-badge&logo=postgresql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+
+**Também uso**
+
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-E34A34?style=for-the-badge&logo=openjdk&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+
+**Aprendendo**
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+
+**Bibliotecas e bancos de dados**
+
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
 ---
 
 ## 📌 Projetos em destaque
 
-### 📚 [DIO — Desafios e Projetos](https://github.com/Felipe04br/DIO)
-Exercícios e projetos desenvolvidos nos cursos da Digital Innovation One: lógica de programação, JavaScript e Python.
+### 🩺 Classificação de Saúde Fetal
+Comparação de modelos de machine learning sobre o dataset `fetal_health` (Kaggle), avaliando os resultados com e sem undersampling.
 
-### 📊 [Projetos da Faculdade](https://github.com/Felipe04br/ProjetosFaculdade)
-Dentre as quais se descata a aplicação em Streamlit para comparar o consumo de medicamentos entre unidades de saúde, com filtros interativos e visualizações.
+`Python` · `Machine Learning` · `Google Colab`
+
+### 📈 Pipeline PNAD Contínua
+Download e processamento de microdados do IBGE com foco na Bahia, com análise, dashboard interativo e relatório em Excel.
+
+`Python` · `Streamlit` · `Excel`
+
+### 🏗️ Sistema de Gestão de Construtora
+Aplicação desktop para gerenciar obras, funcionários, clientes e construtoras, com interface gráfica e persistência em banco de dados.
+
+`Java Swing` · `Maven` · `SQLite`
+
+---
+
+## 📂 Mais no GitHub
+
+- [DIO — Desafios e Projetos](https://github.com/Felipe04br/DIO): exercícios de JavaScript dos cursos da Digital Innovation One
+- [Projetos da Faculdade](https://github.com/Felipe04br/ProjetosFaculdade): inclui uma aplicação em Streamlit que compara o consumo de medicamentos entre unidades de saúde
 
 ---
 
 ## 🎯 Objetivos
 
-- ⚕ Criar soluções tecnológicas para o setor de saúde, unindo farmácia e dados
-- ◈ Atuar como desenvolvedor ou analista de dados, com foco em impacto social positivo
-- ◉ Evoluir continuamente nas trilhas da DIO e em projetos próprios
-
----
+- ⚕ Criar soluções tecnológicas para o setor de saúde, unindo desenvolvimento e dados
+- ◈ Atuar com foco em impacto social positivo
+- ◉ Evoluir continuamente e sempre aplicando em projetos próprios
