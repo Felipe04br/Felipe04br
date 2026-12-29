@@ -4,7 +4,7 @@
 
 ---
 
-Sou farmacêutico em transição para a tecnologia, com foco em atuar como **desenvolvedor** ou **analista de dados**. Combino expertise em planejamento e conhecimento do setor de saúde com habilidades em desenvolvimento para criar soluções que aprimoram processos e cuidados. Meu objetivo é aplicar tecnologia de forma a **impactar positivamente a sociedade**.
+Sou farmacêutico em transição para a tecnologia, com foco em atuar como **desenvolvedor** e **analista de dados**. Combino expertise em planejamento e conhecimento do setor de saúde com habilidades em desenvolvimento para criar soluções que aprimoram processos e cuidados. Meu objetivo é aplicar tecnologia de forma a **impactar positivamente a sociedade**.
 
 ---
 
@@ -35,32 +35,32 @@ Sou farmacêutico em transição para a tecnologia, com foco em atuar como **des
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black)
 
 ---
 
 ## 📌 Projetos em destaque
 
-### 🩺 Classificação de Saúde Fetal
+### 🩺 [Classificação de Saúde Fetal](https://github.com/Felipe04br/fetal-health-classification)
 Comparação de modelos de machine learning sobre o dataset `fetal_health` (Kaggle), avaliando os resultados com e sem undersampling.
 
-`Python` · `Machine Learning` · `Google Colab`
+`Python` · `scikit-learn` · `LightGBM` · `SHAP` · `Google Colab`
 
-### 📈 Pipeline PNAD Contínua
-Download e processamento de microdados do IBGE com foco na Bahia, com análise, dashboard interativo e relatório em Excel.
+### 📈 [Pipeline PNAD Contínua](https://github.com/Felipe04br/PNAD_continua)
+Download e processamento de microdados do IBGE, com foco na Bahia, com análise, dashboard interativo e relatório em Excel.
 
-`Python` · `Streamlit` · `Excel`
+🦆 **[Versão DuckDB](https://github.com/Felipe04br/PNAD_continua/tree/duckdb):** cálculos em SQL, suporte a várias UFs ou ao Brasil inteiro, armazenamento em Parquet e análises adicionais.
 
-### 🏗️ Sistema de Gestão de Construtora
-Aplicação desktop para gerenciar obras, funcionários, clientes e construtoras, com interface gráfica e persistência em banco de dados.
+`Python` · `pandas` · `DuckDB` · `SQL` · `Streamlit` · `Excel`
 
-`Java Swing` · `Maven` · `SQLite`
+### 🏗️ [Sistema de Gestão de Construtora](https://github.com/Felipe04br/Empresa-Gerenciadora-de-Construtoras)
+Aplicação desktop para gerenciar obras, funcionários, clientes e construtoras, com interface gráfica e aplicação de Programação Orientada a Objetos. Trabalho em equipe.
+
+`Java` · `Java Swing` · `POO`
 
 ---
 
 ## 📂 Mais no GitHub
-
-- [DIO — Desafios e Projetos](https://github.com/Felipe04br/DIO): exercícios de JavaScript dos cursos da Digital Innovation One
-- [Projetos da Faculdade](https://github.com/Felipe04br/ProjetosFaculdade): inclui uma aplicação em Streamlit que compara o consumo de medicamentos entre unidades de saúde
 
 ---
 
